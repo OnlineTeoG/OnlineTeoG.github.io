@@ -666,39 +666,21 @@ const PROJECTS = [
     needsDetail: true,
   },
   {
-    slug: "mini-airliner",
-    title: "Mini Airliner",
+    slug: "mini-a350",
+    title: "Mini A350",
     category: "lego",
     tags: ["lego", "aircraft", "aviation", "mini-build", "moc"],
     summary:
-      "A small white airliner with underwing engines and landing gear.",
+      "A micro-scale Airbus A350 in white and grey, with underwing engines and landing gear.",
     description: [
-      "A small LEGO airliner in white and grey, with underwing engines and landing gear.",
-      "Add your notes here: which airliner it's based on. (This description is a placeholder for you to edit.)",
+      "A small LEGO Airbus A350 in white and grey, with underwing engines and landing gear. The underside view shows how the wings and fuselage are built up from Technic beams and plates.",
+      "Add your notes here: the part count and how you captured the A350's shape at this size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
-      { src: "assets/images/mini-airliner/mini-airliner-1.jpg", caption: "Three-quarter view" },
-      { src: "assets/images/mini-airliner/mini-airliner-2.jpg", caption: "Front view" },
-    ],
-    links: {},
-    featured: false,
-    needsDetail: true,
-  },
-  {
-    slug: "grey-jet",
-    title: "Grey Jet",
-    category: "lego",
-    tags: ["lego", "aircraft", "aviation", "mini-build", "moc"],
-    summary:
-      "A small grey jet built from Technic beams and plates.",
-    description: [
-      "A small grey jet aircraft built mostly from Technic beams.",
-      "Add your notes here: which aircraft it's based on. (This description is a placeholder for you to edit.)",
-    ],
-    tools: ["LEGO", "Micro-Scale Design", "Aviation"],
-    images: [
-      { src: "assets/images/grey-jet/grey-jet-1.jpg", caption: "Three-quarter view" },
+      { src: "assets/images/mini-a350/mini-a350-1.jpg", caption: "Three-quarter view" },
+      { src: "assets/images/mini-a350/mini-a350-2.jpg", caption: "Front view" },
+      { src: "assets/images/mini-a350/mini-a350-3.jpg", caption: "Underside" },
     ],
     links: {},
     featured: false,
