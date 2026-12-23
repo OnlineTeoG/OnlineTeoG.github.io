@@ -234,41 +234,20 @@ const PROJECTS = [
     category: "lego",
     tags: ["lego", "star-wars", "spacecraft", "mini-build", "moc"],
     summary:
-      "A small X-Wing with open S-foils, posed in flight on a display stand.",
+      "A small X-Wing with open S-foils, posed in flight on a display stand, plus a micro-scale version.",
     description: [
-      "A small-scale LEGO X-Wing with its S-foils locked in attack position, mounted on a flight stand.",
+      "A small-scale LEGO X-Wing with its S-foils locked in attack position, mounted on a flight stand, alongside a micro-scale version with a yellow astromech droid behind the cockpit.",
       "Add your notes here: the scale, how the wings are angled, and whether they open and close. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "MOC Design"],
     images: [
       { src: "assets/images/x-wing/x-wing-1.jpg", caption: "On a flight stand" },
       { src: "assets/images/x-wing/x-wing-2.jpg", caption: "Front view" },
+      { src: "assets/images/x-wing/x-wing-3.jpg", caption: "Micro-scale version with a yellow astromech" },
     ],
     references: [
       { src: "assets/images/x-wing/reference-1.jpg", caption: "Reference: X-Wing" },
       { src: "assets/images/x-wing/reference-2.jpg", caption: "Reference: X-Wing in a hangar" },
-    ],
-    links: {},
-    featured: false,
-    needsDetail: true,
-  },
-  {
-    slug: "micro-x-wing",
-    title: "Micro X-Wing",
-    category: "lego",
-    tags: ["lego", "star-wars", "spacecraft", "mini-build", "moc"],
-    summary:
-      "An X-Wing reduced to a handful of bricks, with a yellow astromech behind the cockpit.",
-    description: [
-      "A micro-scale LEGO X-Wing with the four wings and a yellow astromech droid behind the cockpit.",
-      "Add your notes here: the part count and what details you chose to keep at this size. (This description is a placeholder for you to edit.)",
-    ],
-    tools: ["LEGO", "Micro-Scale Design"],
-    images: [
-      { src: "assets/images/micro-x-wing/micro-x-wing-1.jpg", caption: "Micro X-Wing" },
-    ],
-    references: [
-      { src: "assets/images/micro-x-wing/reference.jpg", caption: "Reference: X-Wing" },
     ],
     links: {},
     featured: false,
@@ -413,41 +392,20 @@ const PROJECTS = [
     needsDetail: true,
   },
   {
-    slug: "at-st",
-    title: "AT-ST Walker",
-    category: "lego",
-    tags: ["lego", "star-wars", "vehicle", "mini-build", "moc"],
-    summary:
-      "A small AT-ST scout walker on its two legs.",
-    description: [
-      "A small LEGO AT-ST scout walker, with the boxy head on two jointed legs.",
-      "Add your notes here: the scale and how it stays balanced. (This description is a placeholder for you to edit.)",
-    ],
-    tools: ["LEGO", "Micro-Scale Design"],
-    images: [
-      { src: "assets/images/at-st/at-st-1.jpg", caption: "AT-ST" },
-    ],
-    references: [
-      { src: "assets/images/at-st/reference.jpg", caption: "Reference: AT-ST" },
-    ],
-    links: {},
-    featured: false,
-    needsDetail: true,
-  },
-  {
     slug: "micro-at-st",
     title: "Micro AT-ST",
     category: "lego",
     tags: ["lego", "star-wars", "vehicle", "mini-build", "moc"],
     summary:
-      "An AT-ST in just a few bricks.",
+      "A micro-scale AT-ST scout walker, with the boxy head on two jointed legs.",
     description: [
-      "A micro-scale LEGO AT-ST.",
-      "Add your notes here: the part count. (This description is a placeholder for you to edit.)",
+      "A micro-scale LEGO AT-ST scout walker, with the boxy head on two jointed legs.",
+      "Add your notes here: the part count and how it stays balanced. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
-      { src: "assets/images/micro-at-st/micro-at-st-1.jpg", caption: "Micro AT-ST" },
+      { src: "assets/images/micro-at-st/micro-at-st-2.jpg", caption: "Micro AT-ST, front view" },
+      { src: "assets/images/micro-at-st/micro-at-st-1.jpg", caption: "Micro AT-ST, smallest version" },
     ],
     references: [
       { src: "assets/images/micro-at-st/reference.jpg", caption: "Reference: AT-ST" },
