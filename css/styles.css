@@ -464,7 +464,9 @@ section.tight { padding: 56px 0; }
   grid-template-columns: 1fr 300px;
   gap: 56px;
   align-items: start;
-  padding: 48px 0 96px;
+  /* Horizontal padding must match .wrap: this class sits on the same
+     element and would otherwise override the gutter away entirely. */
+  padding: 48px 32px 96px;
 }
 @media (max-width: 860px) { .detail-layout { grid-template-columns: 1fr; } }
 

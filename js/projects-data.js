@@ -889,13 +889,19 @@ const PROJECTS = [
     category: "research",
     tags: ["research", "cad"],
     summary:
-      "Trained a machine-learning model to recognize hand, face, and body gestures, then used it to drive a car's active suspension in response — a patented result from a Clearmotion internship.",
+      "Trained a machine-learning model to recognize hand, face, and body gestures, then used it to drive a car's active suspension in response — work from a ClearMotion internship, later demonstrated publicly in a NIO ET9.",
     description: [
-      "During an internship at Clearmotion, trained and coordinated a machine-learning model to recognize various hand, face, and body gestures from hundreds of collected data samples.",
-      "The resulting model was patented and functional: it could program a car to respond to gestures in real time — for example, waving at the car would make it wave back, using Clearmotion's active suspension technology.",
+      "During an internship at ClearMotion, trained and coordinated a machine-learning model to recognize various hand, face, and body gestures from hundreds of collected data samples.",
+      "The resulting model was functional: it could program a car to respond to gestures in real time — for example, waving at the car would make it wave back, using ClearMotion's active suspension technology. The work contributed to a patent application, filed and currently pending.",
     ],
     tools: ["Machine Learning", "Python", "Active Suspension Systems"],
-    images: [],
+    images: [
+      { src: "assets/images/gesture-recognition/nio-et9-showroom.jpg", caption: "The NIO ET9 used for the demonstration, at NIO House in Munich" },
+    ],
+    videos: [
+      { src: "assets/images/gesture-recognition/gesture-training.mp4", poster: "assets/images/gesture-recognition/gesture-training-poster.jpg", caption: "Building the training set — collecting gesture samples in the lot at ClearMotion, so the model had labeled data to learn from" },
+      { src: "assets/images/gesture-recognition/gesture-nio-et9-demo.mp4", poster: "assets/images/gesture-recognition/gesture-nio-et9-demo-poster.jpg", caption: "The finished system in a NIO ET9 at NIO House in Munich, during the IAA auto show — the car reads the gesture and answers with its body, through ClearMotion's active suspension" },
+    ],
     links: {},
     featured: true,
     needsDetail: false,
