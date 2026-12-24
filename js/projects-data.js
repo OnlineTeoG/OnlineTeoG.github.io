@@ -904,24 +904,6 @@ const PROJECTS = [
     needsDetail: true,
   },
   {
-    slug: "wind-turbine-competition",
-    title: "Competition Wind Turbine",
-    category: "competition",
-    tags: ["cad", "fabrication", "moc"],
-    date: "2026 — In Progress",
-    summary:
-      "Designing and manufacturing a functioning wind turbine for competition at Northeastern, with a focus on blade shape, pitch control, and an emergency brake.",
-    description: [
-      "Ongoing project with Renewable Energy Northeastern University: designing and building a functioning wind turbine for competition.",
-      "Working in Onshape to design the blade shape, a pitch-control mechanism for the blades, and an emergency brake system — covering aerodynamic, mechanical, and safety-critical design in one build.",
-    ],
-    tools: ["Onshape", "CAD", "Mechanical Design"],
-    images: [],
-    links: {},
-    featured: true,
-    needsDetail: true,
-  },
-  {
     slug: "frc-robot-design",
     title: "FIRST Robotics Competition — Robot Subsystems",
     category: "competition",
