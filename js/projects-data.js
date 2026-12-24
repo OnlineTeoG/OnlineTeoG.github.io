@@ -43,7 +43,6 @@ const PROJECTS = [
     title: "Venator-Class Star Destroyer",
     category: "lego",
     tags: ["lego", "star-wars", "spacecraft", "moc"],
-    date: "2026",
     summary:
       "A large scratch-built Venator-class Star Destroyer — the Republic attack cruiser from the Clone Wars — in light grey with red command stripes.",
     description: [
@@ -72,7 +71,6 @@ const PROJECTS = [
     title: "Experimental Floatplane — LEGO Technic",
     category: "lego",
     tags: ["lego", "technic", "aircraft", "aviation", "moc"],
-    date: "2026",
     summary:
       "A scratch-built LEGO Technic bush plane in the spirit of a Piper Cub — currently on floats, with working ailerons, flaps, and elevator.",
     description: [
@@ -890,7 +888,6 @@ const PROJECTS = [
     title: "Gesture Recognition for Active Suspension",
     category: "research",
     tags: ["research", "cad"],
-    date: "Apr — May 2025",
     summary:
       "Trained a machine-learning model to recognize hand, face, and body gestures, then used it to drive a car's active suspension in response — a patented result from a Clearmotion internship.",
     description: [

@@ -65,7 +65,6 @@ function projectCardHTML(project) {
         <div class="card-media">${cardMediaHTML(project)}</div>
         <div class="card-tag-strip">
           <span>${categoryLabel(project.category)}</span>
-          <span>${project.date || ""}</span>
         </div>
         <div class="card-body">
           <h3>${project.title} ${draftFlag}</h3>
@@ -243,9 +242,7 @@ function initProjectDetail() {
     <div class="detail-header">
       <div class="wrap">
         <a class="back-link" href="projects.html">&larr; All Projects</a>
-        <div class="eyebrow">${categoryLabel(project.category)} · ${
-    project.date || ""
-  }</div>
+        <div class="eyebrow">${categoryLabel(project.category)}</div>
         <h1>${project.title}</h1>
       </div>
     </div>
@@ -261,10 +258,6 @@ function initProjectDetail() {
         <div class="spec-row">
           <div class="label">Category</div>
           <div class="val">${categoryLabel(project.category)}</div>
-        </div>
-        <div class="spec-row">
-          <div class="label">Date</div>
-          <div class="val">${project.date || "—"}</div>
         </div>
         <div class="spec-row">
           <div class="label">Tools &amp; Skills</div>
