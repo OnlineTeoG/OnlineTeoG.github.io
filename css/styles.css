@@ -638,7 +638,7 @@ a.tag-chip:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 20px;
 }
 @media (max-width: 720px) { .contact-grid { grid-template-columns: 1fr; } }
@@ -657,7 +657,7 @@ a.tag-chip:hover {
   color: var(--color-text-dim);
   margin-bottom: 10px;
 }
-.contact-card .value { font-size: 1.05rem; font-weight: 500; }
+.contact-card .value { font-size: 1.05rem; font-weight: 500; overflow-wrap: anywhere; }
 
 /* ---------- Footer ---------- */
 
