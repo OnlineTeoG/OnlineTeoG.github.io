@@ -47,7 +47,6 @@ const PROJECTS = [
       "A large scratch-built Venator-class Star Destroyer — the Republic attack cruiser from the Clone Wars — in light grey with red command stripes.",
     description: [
       "A scratch-built LEGO model of the Venator-class Star Destroyer, the Republic's main capital ship through the Clone Wars. It's an original build rather than a set: the wedge hull, the twin dorsal command towers, and the long red spine stripes are all worked out in brick from reference images.",
-      "Add your own notes here — rough length in studs, how you handled the pointed bow and the dorsal hangar spine, part count, and how long it took. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Scale Modeling", "MOC Design"],
     images: [
@@ -64,7 +63,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: true,
-    needsDetail: true,
   },
   {
     slug: "technic-experimental-floatplane",
@@ -102,7 +100,7 @@ const PROJECTS = [
       "A Battle of Hoth diorama built around an AT-AT walker, with a hand-cranked Technic mechanism housed in the backdrop.",
     description: [
       "A diorama of the AT-AT assault on Echo Base from The Empire Strikes Back. A grey AT-AT walker stands on a white snow base framed by a tall backdrop, with snowspeeders and trench details in the foreground.",
-      "The back of the backdrop hides a Technic gear train, and the video shows it being cranked by hand. Add your notes here: what the mechanism moves, the gearing, and what was hardest to get working. (This description is a placeholder for you to edit.)",
+      "The back of the backdrop hides a Technic gear train, and the video shows it being cranked by hand.",
     ],
     tools: ["LEGO", "LEGO Technic", "Gear Trains", "Diorama Design"],
     images: [
@@ -119,7 +117,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "lambda-shuttle-landing",
@@ -130,7 +127,6 @@ const PROJECTS = [
       "An Imperial Lambda-class shuttle touching down on a jungle landing pad, with wings that fold as it lands.",
     description: [
       "A diorama of an Imperial Lambda-class shuttle landing in a jungle clearing, with palm trees, foliage and water around a raised landing pad. The shuttle rides on a black Technic frame, and the video shows the landing and wing-fold motion being operated by hand.",
-      "Add your notes here: how the landing and wing-fold mechanism works, and how the base is built. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "LEGO Technic", "Mechanisms", "Diorama Design"],
     images: [
@@ -147,7 +143,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "at-at-walker",
@@ -158,7 +153,6 @@ const PROJECTS = [
       "A free-standing AT-AT walker with an opening troop bay, built to stand on four slender legs.",
     description: [
       "A LEGO AT-AT walker from The Empire Strikes Back. The body sits high on four jointed legs, and the roof panels lift off to show the troop compartment inside.",
-      "Add your notes here: how you kept the legs stiff enough to carry the body, the scale, and part count. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Scale Modeling", "MOC Design"],
     images: [
@@ -173,7 +167,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "imperial-star-destroyer",
@@ -184,7 +177,6 @@ const PROJECTS = [
       "An Imperial-class Star Destroyer on an angled display stand.",
     description: [
       "A LEGO Imperial-class Star Destroyer mounted on an angled display stand, with the wedge hull, the command tower and the blue engine glow at the stern.",
-      "Add your notes here: how you built the angled hull plates, how the stand attaches, and the size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Scale Modeling", "MOC Design"],
     images: [
@@ -198,7 +190,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "at-te",
@@ -209,7 +200,6 @@ const PROJECTS = [
       "A hand-cranked Technic AT-TE, the six-legged Republic walker from Star Wars.",
     description: [
       "A LEGO Technic AT-TE, the six-legged Republic assault walker from Star Wars, built around a walking mechanism with all six legs driven from a single crank. The video shows it being cranked so the legs step in sequence, then turned over to show the gearing underneath.",
-      "Add your notes here: how the leg linkage works, how the legs are phased, and how you'd add the AT-TE's body and cannon. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO Technic", "Walking Linkages", "Gear Trains"],
     images: [
@@ -224,7 +214,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "x-wing",
@@ -235,7 +224,6 @@ const PROJECTS = [
       "A small X-Wing with open S-foils, posed in flight on a display stand, plus a micro-scale version.",
     description: [
       "A small-scale LEGO X-Wing with its S-foils locked in attack position, mounted on a flight stand, alongside a micro-scale version with a yellow astromech droid behind the cockpit.",
-      "Add your notes here: the scale, how the wings are angled, and whether they open and close. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "MOC Design"],
     images: [
@@ -249,7 +237,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "y-wing",
@@ -260,7 +247,6 @@ const PROJECTS = [
       "A blue-and-white Y-Wing on a flight stand, with its twin engine nacelles.",
     description: [
       "A small-scale LEGO Y-Wing in blue and white, with the long twin engine nacelles and the cockpit up front, mounted on a flight stand.",
-      "Add your notes here: the scale and how you built the nacelles. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "MOC Design"],
     images: [
@@ -273,7 +259,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "u-wing",
@@ -284,7 +269,6 @@ const PROJECTS = [
       "A U-Wing from Rogue One on a flight stand, with its swept wings.",
     description: [
       "A small-scale LEGO U-Wing in white and blue, with the forward-swept wings and the long troop bay, mounted on a flight stand.",
-      "Add your notes here: the scale and whether the wings sweep. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "MOC Design"],
     images: [
@@ -297,7 +281,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "a-wing",
@@ -308,7 +291,6 @@ const PROJECTS = [
       "A small red-and-white A-Wing with the wedge-shaped hull.",
     description: [
       "A small LEGO A-Wing in red and white, capturing the flat wedge hull and the twin engines.",
-      "Add your notes here: the scale and how you got the wedge shape. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -319,7 +301,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "tie-fighter",
@@ -330,7 +311,6 @@ const PROJECTS = [
       "A TIE Fighter with its hexagonal wing panels and ball cockpit.",
     description: [
       "A small LEGO TIE Fighter, with the dark hexagonal solar panels on either side of the round cockpit.",
-      "Add your notes here: the scale and how the wings attach. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -342,7 +322,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "micro-tie-fighter",
@@ -353,7 +332,6 @@ const PROJECTS = [
       "A TIE Fighter in just a few bricks.",
     description: [
       "A micro-scale LEGO TIE Fighter.",
-      "Add your notes here: the part count. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -364,7 +342,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "lambda-shuttle",
@@ -375,7 +352,6 @@ const PROJECTS = [
       "A small Imperial Lambda-class shuttle with the tall dorsal fin, shown in flight and with wings folded.",
     description: [
       "A small LEGO Lambda-class shuttle, shown on a stand with its wings down for flight, and with its wings folded up for landing.",
-      "Add your notes here: the scale and whether the wings fold. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -387,7 +363,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "micro-at-st",
@@ -398,7 +373,6 @@ const PROJECTS = [
       "A micro-scale AT-ST scout walker, with the boxy head on two jointed legs.",
     description: [
       "A micro-scale LEGO AT-ST scout walker, with the boxy head on two jointed legs.",
-      "Add your notes here: the part count and how it stays balanced. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -410,7 +384,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "micro-star-destroyer",
@@ -421,7 +394,6 @@ const PROJECTS = [
       "An Imperial Star Destroyer reduced to a palm-sized wedge.",
     description: [
       "A micro-scale LEGO Imperial Star Destroyer.",
-      "Add your notes here: the part count. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -432,7 +404,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "project-hail-mary",
@@ -443,7 +414,6 @@ const PROJECTS = [
       "The Hail Mary from Andy Weir's novel, with its long spin tether and engine cluster, built on a display stand.",
     description: [
       "A LEGO model of the Hail Mary, the interstellar ship from Andy Weir's novel Project Hail Mary. The build has the cluster of white engine pods, the long tether boom and the solar panel arrays, mounted on a stand.",
-      "Add your notes here: how you interpreted the ship from the book and film, how the tether is supported, and the size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Scale Modeling", "MOC Design"],
     images: [
@@ -457,7 +427,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "jurassic-park-jeep",
@@ -468,7 +437,6 @@ const PROJECTS = [
       "The red-and-white Jurassic Park tour Jeep Wrangler, with an open roll cage and oversized off-road tires.",
     description: [
       "A LEGO version of the Jurassic Park tour Jeep Wrangler in its red-and-white park livery, with an open roll cage, a spare tire and chunky off-road wheels.",
-      "Add your notes here: scale, whether the steering or suspension works, and how you got the livery. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Scale Modeling", "MOC Design"],
     images: [
@@ -481,7 +449,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "rocket-league-cars",
@@ -492,7 +459,6 @@ const PROJECTS = [
       "Two of the best-known cars from Rocket League, the Octane and the Fennec, built as a matched pair.",
     description: [
       "LEGO versions of the Octane and the Fennec, two of the most popular cars in the game Rocket League, built at the same scale so they can sit side by side.",
-      "Add your notes here: how you captured each car's shape at this size and any features like the boost nozzle. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "MOC Design"],
     images: [
@@ -506,7 +472,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "v6-engine",
@@ -517,7 +482,6 @@ const PROJECTS = [
       "A motorized LEGO Technic V6 engine driving a working clutch and six-speed transmission.",
     description: [
       "A LEGO Technic V6 engine, motor-driven, coupled through a working clutch to a six-speed transmission, all packed inside a red, white and black frame. The video shows the engine running and the drivetrain being worked by hand.",
-      "Add your notes here: how the pistons and crankshaft are laid out, how the clutch engages, and how the gear selector moves between the six speeds. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO Technic", "Gear Trains", "Transmissions", "Motorization"],
     images: [
@@ -529,7 +493,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "technic-chassis",
@@ -540,7 +503,6 @@ const PROJECTS = [
       "A bare Technic car chassis with suspension and steering, built without bodywork so the mechanics stay visible.",
     description: [
       "A LEGO Technic rolling chassis with no bodywork, so the suspension, steering and drivetrain are all visible. The video shows the steering and suspension being worked by hand.",
-      "Add your notes here: which systems work (steering, suspension, differential), and what you were testing with this build. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO Technic", "Suspension Design", "Drivetrain"],
     images: [
@@ -552,7 +514,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "dog-face-sculpture",
@@ -563,7 +524,6 @@ const PROJECTS = [
       "A sculpted dog's face in black and white LEGO, with a hand-turned gear mechanism on the back.",
     description: [
       "A LEGO sculpture of a dog's face, built in black with white teeth along the jaw, and a gear on the back that is turned by hand to drive a mechanism.",
-      "Add your notes here: what the gear moves (the jaw, for example), and how you shaped the face. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "LEGO Technic", "Sculpture", "Gear Trains"],
     images: [
@@ -574,7 +534,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "shuttle-carrier",
@@ -597,7 +556,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "dauntless",
@@ -608,7 +566,6 @@ const PROJECTS = [
       "A small grey SBD Dauntless, the WWII US Navy dive bomber.",
     description: [
       "A small LEGO SBD Dauntless in grey, the US Navy carrier dive bomber of WWII, with its propeller up front and the long greenhouse canopy.",
-      "Add your notes here: the part count and how you captured the Dauntless at this size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
@@ -620,7 +577,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "f4u-corsair",
@@ -631,7 +587,6 @@ const PROJECTS = [
       "A small dark-grey F4U Corsair with its big three-blade propeller.",
     description: [
       "A small LEGO F4U Corsair in dark grey, the WWII carrier fighter, with a large three-blade propeller and the wings angled down.",
-      "Add your notes here: how you handled the Corsair's gull wing at this scale. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
@@ -642,7 +597,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "red-propeller-plane",
@@ -653,7 +607,6 @@ const PROJECTS = [
       "A small red-and-white propeller plane posed in flight on a display stand.",
     description: [
       "A small LEGO propeller plane in red and white, mounted in flight on a stand.",
-      "Add your notes here: which aircraft it's based on. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
@@ -661,7 +614,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "mini-a350",
@@ -672,7 +624,6 @@ const PROJECTS = [
       "A micro-scale Airbus A350 in white and grey, with underwing engines and landing gear.",
     description: [
       "A small LEGO Airbus A350 in white and grey, with underwing engines and landing gear. The underside view shows how the wings and fuselage are built up from Technic beams and plates.",
-      "Add your notes here: the part count and how you captured the A350's shape at this size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
@@ -682,7 +633,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "formula-race-car",
@@ -693,7 +643,6 @@ const PROJECTS = [
       "A micro-scale formula car in red and grey, with wings overhanging front and rear.",
     description: [
       "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. A formula car lives in the wings overhanging front and rear and the wheels standing outside the bodywork.",
-      "Add your notes here: the part count and which car inspired it. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -702,7 +651,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "ferrari-f1-car",
@@ -713,7 +661,6 @@ const PROJECTS = [
       "A small Ferrari Formula One car in red and yellow, with a wide front wing and a raised rear wing.",
     description: [
       "A small LEGO Ferrari Formula One car in red with yellow accents, capturing the wide front wing, the exposed wheels and the raised rear wing.",
-      "Add your notes here: which season's car it's based on and the part count. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -721,7 +668,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "semi-truck",
@@ -732,7 +678,6 @@ const PROJECTS = [
       "A small yellow semi truck pulling a grey box trailer.",
     description: [
       "A small LEGO semi truck with a yellow cab and a grey box trailer.",
-      "Add your notes here: the scale and whether the trailer detaches. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -741,7 +686,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "mini-jurassic-park-jeep",
@@ -752,7 +696,6 @@ const PROJECTS = [
       "A micro-scale Jurassic Park tour Jeep in white and red, with a roof light bar and spare wheel.",
     description: [
       "A micro-scale LEGO version of the Jurassic Park tour Jeep in white and red, with the light bar on the roof and a spare wheel on the back.",
-      "Add your notes here: the part count and how it compares to your larger Jurassic Park Jeep. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -761,7 +704,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "titanic",
@@ -772,7 +714,6 @@ const PROJECTS = [
       "A micro-scale RMS Titanic in black, white and red, with its raked funnels.",
     description: [
       "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. An ocean liner like the Titanic lives in the spacing and rake of its funnels and the black-white-red bands of its hull.",
-      "Add your notes here: the part count and which details you kept. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -780,7 +721,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "oared-galley",
@@ -791,7 +731,6 @@ const PROJECTS = [
       "A micro-scale galley with a square sail, a bank of oars and a ram at the bow.",
     description: [
       "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. A galley lives in the oars and the ram.",
-      "Add your notes here: the part count and what era of galley it represents. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -799,7 +738,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "galleon",
@@ -810,7 +748,6 @@ const PROJECTS = [
       "A brown-and-tan galleon with square sails, red pennants, a high stern and a row of guns.",
     description: [
       "A LEGO galleon in brown and tan, with square sails, red pennants, a high stern castle and a row of guns along the side.",
-      "Add your notes here: what ship or era it represents, and the part count. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -820,7 +757,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "soccer-stadium",
@@ -831,7 +767,6 @@ const PROJECTS = [
       "A micro-scale soccer stadium in red and blue, with stands wrapped around a green pitch.",
     description: [
       "A small LEGO soccer stadium with red and blue stands around a green pitch.",
-      "Add your notes here: which stadium it is. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -841,7 +776,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "f1-track-diorama",
@@ -852,7 +786,6 @@ const PROJECTS = [
       "A micro-scale Formula One track diorama, with a red car on the circuit, a grandstand railing and white spires.",
     description: [
       "A small LEGO diorama of a Formula One circuit, with a red car on the black track, a railing along one side and white spires at the corners.",
-      "Add your notes here: which circuit it represents and what the corner details are. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Diorama Design"],
     images: [
@@ -861,7 +794,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "chess-set",
@@ -872,7 +804,6 @@ const PROJECTS = [
       "A full chess set built from bricks, with board and pieces.",
     description: [
       "A LEGO chess set with a black-and-white board and a full set of brick-built pieces.",
-      "Add your notes here: whether it's playable and how you told the pieces apart. (This description is a placeholder for you to edit.)",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -881,7 +812,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "gesture-recognition-active-suspension",
@@ -904,7 +834,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: true,
-    needsDetail: false,
   },
   {
     slug: "lufthansa-747",
@@ -915,7 +844,6 @@ const PROJECTS = [
       "A Lufthansa Boeing 747 model that mounts on the wall and lights up as a room lamp.",
     description: [
       "A white Boeing 747 model in Lufthansa livery that hangs on the wall and glows as a lamp, with the power cable running down from the tail.",
-      "Add your notes here: how it was made (printed, kit, or modified), how the lighting is wired, and the size. (This description is a placeholder for you to edit.)",
     ],
     tools: ["Fabrication", "Lighting", "Aviation"],
     images: [
@@ -928,7 +856,6 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
   {
     slug: "poker-chip-case",
@@ -939,7 +866,6 @@ const PROJECTS = [
       "A laser-cut plywood case with finger joints and a hinged lid, holding a set of engraved wooden poker chips and a deck of cards.",
     description: [
       "A plywood box cut on a laser cutter, assembled with finger joints and a hinged lid. Inside are rows of wooden poker chips, each engraved with a different pattern, and a slot for a deck of cards.",
-      "Add your notes here: what software you designed it in, the material thickness, how you sized the chip rows, and how many chips it holds. (This description is a placeholder for you to edit.)",
     ],
     tools: ["Laser Cutting", "CAD", "Woodworking"],
     images: [
@@ -949,6 +875,5 @@ const PROJECTS = [
     ],
     links: {},
     featured: false,
-    needsDetail: true,
   },
 ];
