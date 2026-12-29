@@ -331,7 +331,7 @@ const PROJECTS = [
     summary:
       "A TIE Fighter in just a few bricks.",
     description: [
-      "A micro-scale LEGO TIE Fighter.",
+      "A micro-scale LEGO TIE Fighter built from a handful of pieces: two black wing panels on either side of a grey ball cockpit.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -370,9 +370,9 @@ const PROJECTS = [
     category: "lego",
     tags: ["lego", "star-wars", "vehicle", "mini-build", "moc"],
     summary:
-      "A micro-scale AT-ST scout walker, with the boxy head on two jointed legs.",
+      "Two micro-scale AT-ST scout walkers, each a boxy head on two jointed legs.",
     description: [
-      "A micro-scale LEGO AT-ST scout walker, with the boxy head on two jointed legs.",
+      "Two micro-scale LEGO AT-ST scout walkers in grey, each with the boxy head and side guns on two jointed legs. The second photo shows the smallest version.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -393,7 +393,7 @@ const PROJECTS = [
     summary:
       "An Imperial Star Destroyer reduced to a palm-sized wedge.",
     description: [
-      "A micro-scale LEGO Imperial Star Destroyer.",
+      "A palm-sized LEGO Imperial Star Destroyer in dark grey, with the stepped wedge hull, the two round domes on the bridge tower and a touch of engine glow at the stern.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -606,7 +606,7 @@ const PROJECTS = [
     summary:
       "A small red-and-white propeller plane posed in flight on a display stand.",
     description: [
-      "A small LEGO propeller plane in red and white, mounted in flight on a stand.",
+      "A small LEGO propeller plane in red with white trim and a black propeller, mounted in flight on a red display stand.",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Aviation"],
     images: [
@@ -642,7 +642,7 @@ const PROJECTS = [
     summary:
       "A micro-scale formula car in red and grey, with wings overhanging front and rear.",
     description: [
-      "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. A formula car lives in the wings overhanging front and rear and the wheels standing outside the bodywork.",
+      "A micro-scale LEGO formula car in red and dark grey, with the front and rear wings overhanging the body and the wheels standing outside the bodywork.",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -675,9 +675,9 @@ const PROJECTS = [
     category: "lego",
     tags: ["lego", "vehicle", "mini-build", "moc"],
     summary:
-      "A small yellow semi truck pulling a grey box trailer.",
+      "A small yellow semi truck pulling a yellow-and-grey box trailer.",
     description: [
-      "A small LEGO semi truck with a yellow cab and a grey box trailer.",
+      "A small LEGO semi truck with a yellow cab and a yellow box trailer with a grey roof.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -713,7 +713,7 @@ const PROJECTS = [
     summary:
       "A micro-scale RMS Titanic in black, white and red, with its raked funnels.",
     description: [
-      "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. An ocean liner like the Titanic lives in the spacing and rake of its funnels and the black-white-red bands of its hull.",
+      "A micro-scale LEGO RMS Titanic with a black hull over a red waterline, a white superstructure and a row of raked funnels.",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -730,7 +730,7 @@ const PROJECTS = [
     summary:
       "A micro-scale galley with a square sail, a bank of oars and a ram at the bow.",
     description: [
-      "At this scale you can't reproduce a shape, only imply it, so the job becomes choosing what to keep. A galley lives in the oars and the ram.",
+      "A micro-scale LEGO galley in brown and tan, with a square sail on a single mast, a bank of oars along the side and a ram at the bow.",
     ],
     tools: ["LEGO", "Micro-Scale Design", "Parts Efficiency"],
     images: [
@@ -766,7 +766,7 @@ const PROJECTS = [
     summary:
       "A micro-scale soccer stadium in red and blue, with stands wrapped around a green pitch.",
     description: [
-      "A small LEGO soccer stadium with red and blue stands around a green pitch.",
+      "A small LEGO soccer stadium with red, blue and grey stands wrapped around a green pitch, and a tower at one corner.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -803,7 +803,7 @@ const PROJECTS = [
     summary:
       "A full chess set built from bricks, with board and pieces.",
     description: [
-      "A LEGO chess set with a black-and-white board and a full set of brick-built pieces.",
+      "A LEGO chess set on a black-and-white board framed in tan and black, with a full set of brick-built black and white pieces.",
     ],
     tools: ["LEGO", "Micro-Scale Design"],
     images: [
@@ -817,7 +817,7 @@ const PROJECTS = [
     slug: "gesture-recognition-active-suspension",
     title: "Gesture Recognition for Active Suspension",
     category: "research",
-    tags: ["research", "cad"],
+    tags: ["research"],
     summary:
       "Trained a machine-learning model to recognize hand, face, and body gestures, then used it to drive a car's active suspension in response — work from a ClearMotion internship, later demonstrated publicly in a NIO ET9.",
     description: [
